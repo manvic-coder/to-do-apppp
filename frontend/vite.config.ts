@@ -39,6 +39,8 @@ export default defineConfig(({ mode }) => ({
   // for 10-30s (browser checks/screenshots time out).
   optimizeDeps: {
     include: [
+      "gsap",
+      "gsap/ScrollTrigger",
       "react",
       "react-dom",
       "react-dom/client",
